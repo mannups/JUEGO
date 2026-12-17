@@ -4,7 +4,7 @@ import java.util.Random;
 
 public class Jugador {
 
-	//juego de mierda
+	//juego de moises (ps)
 	
 	
 	String nombre;
